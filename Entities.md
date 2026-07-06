@@ -21,3 +21,12 @@ A dash switch that will reset and close the temple gate it opened after a set ti
 
 ### Arbitrary Angle Cloud
 A cloud that can move at any angle instead of just down then up. The direction is based on the rebound direction, so vanilla would be 90 degrees. It also has a toggleable arrow to indicate its direction.
+
+### Dash Move Block
+A move block that can be activated by dashing into it. You can also have it be activated normally but not until it has been dashed into. The speed, startup time, break sound, and border texture can all be customized.
+
+### Buffer Fix Spring
+A spring that will cancel any forcemove when the player dashes, preventing the small wiggle that occurs when you buffer a dash from a spring in vanilla. Also has a generic down facing option.
+
+### Mirror Customizer
+Any entities inside of this can either have a reflection given to them or one taken away. This can be updated for new positions when a specified flag is set. It can accept both lonn names and class names.
